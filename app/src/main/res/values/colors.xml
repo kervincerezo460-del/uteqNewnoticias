@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_screen_bg">#F8FAFC</color>
+    <color name="color_card_bg">#FFFFFF</color>
+    <color name="color_card_stroke">#E2E8F0</color>
+    <color name="color_header_text">#FFFFFF</color>
+    <color name="color_header_subtext">#D1FAE5</color>
+    <color name="color_title_text">#0F172A</color>
+    <color name="color_subtitle_gold">#B45309</color>
+    <color name="color_body_text">#475569</color>
+    <color name="color_status_text">#047857</color>
+    <color name="color_pill_bg">#ECFDF5</color>
+    <color name="color_pill_text">#047857</color>
+    <color name="color_circle_green">#10B981</color>
+    <color name="color_button_stroke">#10B981</color>
+    <color name="color_button_text">#047857</color>
+    <color name="color_pub_title">#0F172A</color>
+    <color name="color_icon_tint">#10B981</color>
+
+    <color name="color_primary">#0F5132</color>
+    <color name="color_primary_variant">#167C4A</color>
+    <color name="color_accent_gold">#D97706</color>
+    <color name="color_pdf_btn">#DC2626</color>
+    <color name="color_html_btn">#2563EB</color>
+</resources>

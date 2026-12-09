@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0F5132</item>
+        <item name="colorSecondary">#D97706</item>
+        <item name="android:statusBarColor">#0A3C23</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#F8FAFC</item>
+        <item name="materialAlertDialogTheme">@style/MaterialAlertDialogTheme</item>
+    </style>
+
+    <style name="MaterialAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/color_card_bg</item>
+        <item name="colorOnSurface">@color/color_pub_title</item>
+        <item name="colorOnSurfaceVariant">@color/color_body_text</item>
+        <item name="colorPrimary">@color/color_primary</item>
+    </style>
+
+    <style name="RoundedImageView">
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="RoundedPortadaView">
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

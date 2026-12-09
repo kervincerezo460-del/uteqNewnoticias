@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="90dp"
+    android:height="120dp"
+    android:viewportWidth="90"
+    android:viewportHeight="120">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M0,0h90v120H0z" />
+
+    <!-- Book cover decoration lines -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:pathData="M0,0h10v120H0z" />
+
+    <!-- Journal Icon -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M55,42H35c-2.2,0 -4,1.8 -4,4v28c0,2.2 1.8,4 4,4h20c2.2,0 4,-1.8 4,-4V46c0,-2.2 -1.8,-4 -4,-4zm-2,28H37V48h16v22zM39,52h12v3H39zm0,6h12v3H39zm0,6h8v3H39z" />
+</vector>
